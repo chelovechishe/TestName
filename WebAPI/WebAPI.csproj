@@ -39,7 +39,7 @@
 	  <Folder Include="wwwroot\uploads\" />
 	</ItemGroup>
 	<PropertyGroup>
-		<RuntimeIdentifier>linux</RuntimeIdentifier>
+		<RuntimeIdentifier>win-x64</RuntimeIdentifier>
 		<SelfContained>true</SelfContained>
 	</PropertyGroup>
 </Project>
