@@ -6,7 +6,7 @@ COPY ["WebAPI/WebAPI.csproj", "WebAPI/"]
 COPY ["Application/Application.csproj", "Application/"]
 COPY ["Infrastructure/Infrastructure.csproj", "Infrastructure/"]
 COPY ["Domain/Domain.csproj", "Domain/"]
-RUN dotnet restore "WebAPI/WebAPI.csproj"
+RUN dotnet restore "WebAPI/WebAPI.csproj" -r linux-x64
 
 COPY . .
 WORKDIR "/src/WebAPI"
