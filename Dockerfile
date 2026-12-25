@@ -10,13 +10,12 @@ RUN dotnet restore "WebAPI/WebAPI.csproj"
 
 COPY . .
 WORKDIR "/src/WebAPI"
-RUN dotnet publish "WebAPI.csproj" -c Release -o /app/publish --no-restore
+RUN dotnet publish "WebAPI.csproj" -c Release -r linux-x64 -o /app/publish --no-restore
 
 # Этап запуска
 FROM mcr.microsoft.com/dotnet/aspnet:8.0 AS final
 WORKDIR /app
 
-# Папка для загруженных файлов (сканы)
 RUN mkdir -p /app/wwwroot/uploads
 
 EXPOSE 35010
