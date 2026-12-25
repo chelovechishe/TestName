@@ -19,8 +19,8 @@ WORKDIR /app
 # Папка для загруженных файлов (сканы)
 RUN mkdir -p /app/wwwroot/uploads
 
-EXPOSE 8080
-ENV ASPNETCORE_URLS=http://+:8080
+EXPOSE 35010
+ENV ASPNETCORE_URLS=http://+:35010
 
 COPY --from=build /app/publish .
 ENTRYPOINT ["dotnet", "WebAPI.dll"]
